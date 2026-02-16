@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Page</title>
+</head>
+<body>
+
+<h1>หน้า Form ของฉัน</h1>
+<p>Lab 7 ทำสำเร็จ 🎉</p>
+
+<form method="post">
+    {% csrf_token %}
+
+    <label>ชื่อ:</label><br>
+    <input type="text" name="name"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email"><br><br>
+
+    <button type="submit">ส่งข้อมูล</button>
+</form>
+
+</body>
+</html>
